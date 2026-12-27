@@ -2,7 +2,7 @@ name: Gerar cobrinha
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#F472B6&color_dots=#1E1B2E,#4C1D95,#6D28D9,#7C3AED,#A78BFA
+            dist/snake.svg?color_snake=#D3FE3E&color_dots=#1E1B2E,#004E8F,#0084FA,#78B4FC,#8AD8FF
 
       - name: Publicar a imagem
         uses: crazy-max/ghaction-github-pages@v5
