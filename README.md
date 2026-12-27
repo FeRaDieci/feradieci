@@ -30,6 +30,12 @@ Escreva aqui uma apresentação curta.
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=FeRaDieci&locale=pt-br&layout=compact&border_color=D3FE3E&title_color=D3FE3E&theme=dark" alt="Linguagens mais usadas">
 </div>
 
+## Contribuições
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/FeRaDieci/FeRaDieci/output/snake.svg" alt="Cobrinha das contribuições" width="100%">
+</div>
+
 ## Projetos
 
 | Projeto | O que faz | Feito com |
