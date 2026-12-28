@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D3FE3E&height=200&section=header&text=Fernando%20'FeRa'%20Rapente&fontSize=50&fontColor=ffffff" alt="Cabeçalho" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D3FE3E&center=true&vCenter=true&size=22&width=800&lines=Futuro+programador+C-Sharp+e+dev+indie+na+Unity;Artista+digital+pelo+Krita" alt="Frases animadas">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D3FE3E&center=true&vCenter=true&size=22&width=800&lines=Futuro+programador+backend+C-Sharp+e+dev+indie+na+Unity;Artista+desenhista+digital+pelo+Krita" alt="Frases animadas">
 
 </div>
 
@@ -13,7 +13,7 @@ Escreva aqui uma apresentação curta.
 
 - **Estudando:** C# com um curso pago da Udemy. Depois vou aprender como criar jogos 2d na Unity. Além de estar fazendo o ensino médio com técnico em desenvolvimento de sistemas 👨‍💻
 - **Criando:** Magicídio: um projeto de jogo indie meu. Atualmente pausado, enquanto estudo as ferramentas necessárias 🧙‍♂️
-- **Objetivo:** Viver bem trabalhando com o que eu gosto e me tornar um desenvolvedor de jogos indies 🤩
+- **Objetivo:** Viver bem trabalhando com o que eu gosto (backend) e me tornar um desenvolvedor de jogos indies 🤩
 
 ## Tecnologias
 
