@@ -9,8 +9,6 @@
 
 ## Sobre mim
 
-Escreva aqui uma apresentação curta.
-
 - **Estudando:** C# com um curso pago da Udemy. Depois vou aprender como criar jogos 2d na Unity. Além de estar fazendo o ensino médio com técnico em desenvolvimento de sistemas 👨‍💻
 - **Criando:** Magicídio: um projeto de jogo indie meu. Atualmente pausado, enquanto estudo as ferramentas necessárias 🧙‍♂️
 - **Objetivo:** Viver bem trabalhando com o que eu gosto (backend) e me tornar um desenvolvedor de jogos indies 🤩
